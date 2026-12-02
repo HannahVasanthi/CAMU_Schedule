@@ -183,13 +183,9 @@ Publish the website in the LocalHost.
         <td>Computer Architecture (CA)</td>
 
     </tr>
-
-
-   </table>
-
-   </body>
-
-   </html>
+    </table>
+    </body>
+    </html>
 
 
 ## OUTPUT:
