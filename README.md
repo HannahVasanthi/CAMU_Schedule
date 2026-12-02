@@ -31,6 +31,7 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
+```
 <html>
     <head>
         <title>SLOT TIME TABLE (Bootstrap)</title>
@@ -186,7 +187,7 @@ Publish the website in the LocalHost.
     </table>
     </body>
     </html>
-
+```
 
 ## OUTPUT:
 ![alt text](image.png)
